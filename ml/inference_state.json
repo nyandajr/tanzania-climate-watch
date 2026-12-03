@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:35:12.991208+00:00",
+  "generated_at": "2026-12-03T20:50:10.904104+00:00",
   "model": "Ridge Regression (sklearn)",
   "features": [
     "hour_sin",
@@ -15,41 +15,41 @@
     {
       "city": "Dar es Salaam",
       "city_key": "dar_es_salaam",
-      "mae": 0.12581687565821847,
-      "data_points": 13181,
-      "next_hour_prediction": 28.520838959917988,
+      "mae": 0.12579918288780656,
+      "data_points": 13182,
+      "next_hour_prediction": 28.42344474695766,
       "model_type": "ridge_regression"
     },
     {
       "city": "Dodoma",
       "city_key": "dodoma",
-      "mae": 0.21304485849323646,
-      "data_points": 13303,
-      "next_hour_prediction": 25.018483057115496,
+      "mae": 0.21281757086061256,
+      "data_points": 13304,
+      "next_hour_prediction": 24.721585565216667,
       "model_type": "ridge_regression"
     },
     {
       "city": "Arusha",
       "city_key": "arusha",
-      "mae": 0.20565359812140985,
-      "data_points": 13322,
-      "next_hour_prediction": 19.993844806867997,
+      "mae": 0.20524272231851562,
+      "data_points": 13323,
+      "next_hour_prediction": 19.897870860658653,
       "model_type": "ridge_regression"
     },
     {
       "city": "Mwanza",
       "city_key": "mwanza",
-      "mae": 0.20087253709943093,
-      "data_points": 13344,
-      "next_hour_prediction": 22.823002159720694,
+      "mae": 0.20103836111822104,
+      "data_points": 13345,
+      "next_hour_prediction": 22.816943071298216,
       "model_type": "ridge_regression"
     },
     {
       "city": "Zanzibar",
       "city_key": "zanzibar",
-      "mae": 0.13770401205133656,
-      "data_points": 13359,
-      "next_hour_prediction": 27.834445821242262,
+      "mae": 0.13766823806123182,
+      "data_points": 13360,
+      "next_hour_prediction": 27.834745101449098,
       "model_type": "ridge_regression"
     }
   ]
