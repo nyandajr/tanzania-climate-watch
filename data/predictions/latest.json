@@ -2,11 +2,11 @@
   {
     "city_key": "dar_es_salaam",
     "city": "Dar es Salaam",
-    "predicted_at": "2026-12-03T19:05:19.157991+00:00",
+    "predicted_at": "2026-12-03T19:20:09.783170+00:00",
     "model_type": "ridge_regression",
-    "mae": 0.12564676196979274,
-    "data_points": 13175,
-    "next_hour_prediction": 28.759249323480358,
+    "mae": 0.12569590848221815,
+    "data_points": 13176,
+    "next_hour_prediction": 28.755220477344917,
     "forecast_7day": {
       "dates": [
         "2026-12-03",
@@ -36,33 +36,33 @@
         24.8
       ],
       "precipitation": [
-        2.3,
-        3.5,
-        2.8,
-        2.8,
+        2.0,
+        3.0,
+        2.1,
         1.9,
-        6.9,
-        8.4
+        3.0,
+        6.0,
+        4.5
       ],
       "windspeed_max": [
-        16.3,
-        14.5,
-        14.4,
-        17.4,
-        12.2,
+        15.7,
+        15.0,
+        16.1,
+        18.5,
+        13.6,
         11.9,
-        10.1
+        11.1
       ]
     }
   },
   {
     "city_key": "dodoma",
     "city": "Dodoma",
-    "predicted_at": "2026-12-03T19:05:19.681753+00:00",
+    "predicted_at": "2026-12-03T19:20:10.200293+00:00",
     "model_type": "ridge_regression",
-    "mae": 0.2128953972223808,
-    "data_points": 13297,
-    "next_hour_prediction": 26.744449098378745,
+    "mae": 0.213016894375061,
+    "data_points": 13298,
+    "next_hour_prediction": 26.543801841721844,
     "forecast_7day": {
       "dates": [
         "2026-12-03",
@@ -93,19 +93,19 @@
       ],
       "precipitation": [
         0.0,
-        0.0,
         0.2,
         0.2,
-        1.5,
         0.9,
-        3.6
+        0.3,
+        1.5,
+        2.1
       ],
       "windspeed_max": [
-        23.6,
-        23.9,
-        24.9,
-        21.9,
-        23.8,
+        23.3,
+        24.0,
+        25.0,
+        21.8,
+        24.0,
         21.4,
         20.2
       ]
@@ -114,11 +114,11 @@
   {
     "city_key": "arusha",
     "city": "Arusha",
-    "predicted_at": "2026-12-03T19:05:20.097537+00:00",
+    "predicted_at": "2026-12-03T19:20:10.769136+00:00",
     "model_type": "ridge_regression",
-    "mae": 0.20730226013732272,
-    "data_points": 13316,
-    "next_hour_prediction": 21.08437188433675,
+    "mae": 0.207230310383391,
+    "data_points": 13317,
+    "next_hour_prediction": 20.884261361156682,
     "forecast_7day": {
       "dates": [
         "2026-12-03",
@@ -148,33 +148,33 @@
         17.7
       ],
       "precipitation": [
-        0.8,
+        0.6,
         0.7,
         0.0,
-        0.0,
-        4.5,
-        2.1,
+        0.5,
+        1.6,
+        4.8,
         1.8
       ],
       "windspeed_max": [
-        14.8,
-        16.0,
+        14.3,
+        16.6,
         14.2,
-        17.0,
-        11.0,
-        18.7,
-        18.7
+        16.2,
+        10.9,
+        18.4,
+        18.5
       ]
     }
   },
   {
     "city_key": "mwanza",
     "city": "Mwanza",
-    "predicted_at": "2026-12-03T19:05:20.590199+00:00",
+    "predicted_at": "2026-12-03T19:20:11.196128+00:00",
     "model_type": "ridge_regression",
-    "mae": 0.2004646004145492,
-    "data_points": 13338,
-    "next_hour_prediction": 23.51976326117468,
+    "mae": 0.20054481256389164,
+    "data_points": 13339,
+    "next_hour_prediction": 23.319056844613222,
     "forecast_7day": {
       "dates": [
         "2026-12-03",
@@ -204,33 +204,33 @@
         19.2
       ],
       "precipitation": [
-        4.6,
-        12.1,
-        16.1,
-        12.9,
-        11.2,
-        15.8,
-        4.5
+        4.5,
+        9.4,
+        9.1,
+        26.1,
+        12.4,
+        7.1,
+        8.9
       ],
       "windspeed_max": [
         17.2,
-        13.5,
-        14.2,
-        17.3,
-        12.9,
+        12.6,
+        15.2,
+        16.9,
+        13.9,
         10.8,
-        13.8
+        11.3
       ]
     }
   },
   {
     "city_key": "zanzibar",
     "city": "Zanzibar",
-    "predicted_at": "2026-12-03T19:05:21.064946+00:00",
+    "predicted_at": "2026-12-03T19:20:11.664918+00:00",
     "model_type": "ridge_regression",
-    "mae": 0.13778798484306126,
-    "data_points": 13353,
-    "next_hour_prediction": 28.121577950442113,
+    "mae": 0.13781625121094732,
+    "data_points": 13354,
+    "next_hour_prediction": 28.121675499900345,
     "forecast_7day": {
       "dates": [
         "2026-12-03",
@@ -261,12 +261,12 @@
       ],
       "precipitation": [
         2.2,
-        2.6,
-        2.8,
-        1.8,
-        3.3,
-        2.4,
-        7.7
+        1.5,
+        1.1,
+        1.5,
+        2.7,
+        5.7,
+        5.9
       ],
       "windspeed_max": [
         19.6,
