@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:05:09.800541+00:00",
+  "generated_at": "2026-12-03T08:21:12.696521+00:00",
   "model": "Ridge Regression (sklearn)",
   "features": [
     "hour_sin",
@@ -31,25 +31,25 @@
     {
       "city": "Arusha",
       "city_key": "arusha",
-      "mae": 0.2066011321674639,
-      "data_points": 13272,
-      "next_hour_prediction": 26.580326541916644,
+      "mae": 0.20645034729971984,
+      "data_points": 13273,
+      "next_hour_prediction": 26.973723278935918,
       "model_type": "ridge_regression"
     },
     {
       "city": "Mwanza",
       "city_key": "mwanza",
-      "mae": 0.20324482238399522,
-      "data_points": 13294,
-      "next_hour_prediction": 25.643438050137682,
+      "mae": 0.20317192991527094,
+      "data_points": 13295,
+      "next_hour_prediction": 25.939376359925163,
       "model_type": "ridge_regression"
     },
     {
       "city": "Zanzibar",
       "city_key": "zanzibar",
-      "mae": 0.13902805146534858,
-      "data_points": 13309,
-      "next_hour_prediction": 32.30778955836357,
+      "mae": 0.13905966790766355,
+      "data_points": 13310,
+      "next_hour_prediction": 32.40640964318637,
       "model_type": "ridge_regression"
     }
   ]
