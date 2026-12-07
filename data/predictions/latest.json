@@ -2,11 +2,11 @@
   {
     "city_key": "dar_es_salaam",
     "city": "Dar es Salaam",
-    "predicted_at": "2026-12-07T18:50:46.581616+00:00",
+    "predicted_at": "2026-12-07T19:05:09.684693+00:00",
     "model_type": "ridge_regression",
-    "mae": 0.12399293309153735,
-    "data_points": 13553,
-    "next_hour_prediction": 28.834093770893205,
+    "mae": 0.12406793376405587,
+    "data_points": 13554,
+    "next_hour_prediction": 28.401436820000637,
     "forecast_7day": {
       "dates": [
         "2026-12-07",
@@ -36,13 +36,13 @@
         24.8
       ],
       "precipitation": [
-        1.1,
-        4.0,
-        3.2,
-        2.8,
-        3.5,
-        5.4,
-        2.9
+        1.6,
+        6.7,
+        5.5,
+        5.8,
+        1.9,
+        7.5,
+        5.7
       ],
       "windspeed_max": [
         15.2,
@@ -58,21 +58,67 @@
   {
     "city_key": "dodoma",
     "city": "Dodoma",
-    "predicted_at": "2026-12-07T18:50:47.102522+00:00",
+    "predicted_at": "2026-12-07T19:05:10.197287+00:00",
     "model_type": "ridge_regression",
-    "mae": 0.19552933296571912,
-    "data_points": 13674,
-    "next_hour_prediction": 25.4430278670905,
-    "forecast_7day": {}
+    "mae": 0.19561196278974327,
+    "data_points": 13675,
+    "next_hour_prediction": 24.895131092708564,
+    "forecast_7day": {
+      "dates": [
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "temp_max": [
+        33.0,
+        31.8,
+        32.6,
+        32.4,
+        33.3,
+        30.5,
+        30.0
+      ],
+      "temp_min": [
+        20.8,
+        20.9,
+        20.2,
+        20.5,
+        20.0,
+        20.7,
+        19.7
+      ],
+      "precipitation": [
+        0.1,
+        0.2,
+        0.8,
+        0.3,
+        0.0,
+        3.0,
+        11.0
+      ],
+      "windspeed_max": [
+        23.2,
+        22.6,
+        24.8,
+        24.5,
+        24.7,
+        23.8,
+        12.5
+      ]
+    }
   },
   {
     "city_key": "arusha",
     "city": "Arusha",
-    "predicted_at": "2026-12-07T18:50:47.602166+00:00",
+    "predicted_at": "2026-12-07T19:05:10.679904+00:00",
     "model_type": "ridge_regression",
-    "mae": 0.19829393306524912,
-    "data_points": 13694,
-    "next_hour_prediction": 19.03051076813581,
+    "mae": 0.1986209603498868,
+    "data_points": 13695,
+    "next_hour_prediction": 19.93838478550108,
     "forecast_7day": {
       "dates": [
         "2026-12-07",
@@ -102,13 +148,13 @@
         16.8
       ],
       "precipitation": [
-        1.3,
-        2.9,
-        1.9,
+        1.6,
+        3.0,
+        0.8,
         1.4,
-        3.6,
-        34.6,
-        18.1
+        4.7,
+        35.6,
+        12.4
       ],
       "windspeed_max": [
         19.6,
@@ -124,11 +170,11 @@
   {
     "city_key": "mwanza",
     "city": "Mwanza",
-    "predicted_at": "2026-12-07T18:50:48.155983+00:00",
+    "predicted_at": "2026-12-07T19:05:11.106628+00:00",
     "model_type": "ridge_regression",
-    "mae": 0.19818809277482363,
-    "data_points": 13716,
-    "next_hour_prediction": 22.946654468310918,
+    "mae": 0.19828108017967572,
+    "data_points": 13717,
+    "next_hour_prediction": 23.046596292373554,
     "forecast_7day": {
       "dates": [
         "2026-12-07",
@@ -158,13 +204,13 @@
         19.3
       ],
       "precipitation": [
-        2.0,
-        10.8,
-        5.0,
-        2.9,
-        4.0,
-        10.6,
-        12.1
+        1.8,
+        8.9,
+        3.0,
+        2.6,
+        1.3,
+        15.6,
+        7.2
       ],
       "windspeed_max": [
         14.5,
@@ -180,11 +226,11 @@
   {
     "city_key": "zanzibar",
     "city": "Zanzibar",
-    "predicted_at": "2026-12-07T18:50:48.595272+00:00",
+    "predicted_at": "2026-12-07T19:05:11.571961+00:00",
     "model_type": "ridge_regression",
-    "mae": 0.1374650004688165,
-    "data_points": 13731,
-    "next_hour_prediction": 27.763400861511386,
+    "mae": 0.1376102986624895,
+    "data_points": 13732,
+    "next_hour_prediction": 28.06450117095262,
     "forecast_7day": {
       "dates": [
         "2026-12-07",
@@ -214,13 +260,13 @@
         24.0
       ],
       "precipitation": [
-        2.3,
-        2.7,
-        4.8,
         2.2,
-        1.5,
-        4.8,
-        0.9
+        5.9,
+        1.9,
+        5.4,
+        3.7,
+        10.2,
+        5.6
       ],
       "windspeed_max": [
         19.3,
