@@ -2,7 +2,7 @@
   "dar_es_salaam": {
     "latitude": -6.783831,
     "longitude": 39.242424,
-    "generationtime_ms": 0.46074390411376953,
+    "generationtime_ms": 0.8879899978637695,
     "utc_offset_seconds": 10800,
     "timezone": "Africa/Dar_es_Salaam",
     "timezone_abbreviation": "GMT+3",
@@ -17,13 +17,13 @@
       "weathercode": "wmo code"
     },
     "current_weather": {
-      "time": "2026-12-09T05:15",
+      "time": "2026-12-09T05:30",
       "interval": 900,
       "temperature": 26.0,
       "windspeed": 6.4,
-      "winddirection": 227,
+      "winddirection": 225,
       "is_day": 0,
-      "weathercode": 1
+      "weathercode": 0
     },
     "hourly_units": {
       "time": "iso8601",
@@ -1112,13 +1112,13 @@
     "meta": {
       "city": "Dar es Salaam",
       "city_key": "dar_es_salaam",
-      "fetched_at": "2026-12-09T02:20:02.754928+00:00"
+      "fetched_at": "2026-12-09T02:35:03.958855+00:00"
     }
   },
   "dodoma": {
     "latitude": -6.151142,
     "longitude": 35.714283,
-    "generationtime_ms": 0.2797842025756836,
+    "generationtime_ms": 0.4228353500366211,
     "utc_offset_seconds": 10800,
     "timezone": "Africa/Dar_es_Salaam",
     "timezone_abbreviation": "GMT+3",
@@ -1133,13 +1133,13 @@
       "weathercode": "wmo code"
     },
     "current_weather": {
-      "time": "2026-12-09T05:15",
+      "time": "2026-12-09T05:30",
       "interval": 900,
-      "temperature": 20.2,
-      "windspeed": 16.7,
-      "winddirection": 82,
+      "temperature": 20.1,
+      "windspeed": 16.0,
+      "winddirection": 81,
       "is_day": 0,
-      "weathercode": 0
+      "weathercode": 1
     },
     "hourly_units": {
       "time": "iso8601",
@@ -2228,13 +2228,13 @@
     "meta": {
       "city": "Dodoma",
       "city_key": "dodoma",
-      "fetched_at": "2026-12-09T02:20:02.947909+00:00"
+      "fetched_at": "2026-12-09T02:35:04.253816+00:00"
     }
   },
   "arusha": {
     "latitude": -3.4094903,
     "longitude": 36.69903,
-    "generationtime_ms": 0.6395578384399414,
+    "generationtime_ms": 0.457763671875,
     "utc_offset_seconds": 10800,
     "timezone": "Africa/Dar_es_Salaam",
     "timezone_abbreviation": "GMT+3",
@@ -2249,13 +2249,13 @@
       "weathercode": "wmo code"
     },
     "current_weather": {
-      "time": "2026-12-09T05:15",
+      "time": "2026-12-09T05:30",
       "interval": 900,
-      "temperature": 18.3,
-      "windspeed": 3.6,
-      "winddirection": 143,
+      "temperature": 18.0,
+      "windspeed": 2.2,
+      "winddirection": 145,
       "is_day": 0,
-      "weathercode": 1
+      "weathercode": 2
     },
     "hourly_units": {
       "time": "iso8601",
@@ -3344,13 +3344,13 @@
     "meta": {
       "city": "Arusha",
       "city_key": "arusha",
-      "fetched_at": "2026-12-09T02:20:03.148235+00:00"
+      "fetched_at": "2026-12-09T02:35:04.472789+00:00"
     }
   },
   "mwanza": {
     "latitude": -2.4956064,
     "longitude": 32.930347,
-    "generationtime_ms": 0.3955364227294922,
+    "generationtime_ms": 0.3148317337036133,
     "utc_offset_seconds": 10800,
     "timezone": "Africa/Dar_es_Salaam",
     "timezone_abbreviation": "GMT+3",
@@ -3365,11 +3365,11 @@
       "weathercode": "wmo code"
     },
     "current_weather": {
-      "time": "2026-12-09T05:15",
+      "time": "2026-12-09T05:30",
       "interval": 900,
-      "temperature": 20.6,
-      "windspeed": 1.5,
-      "winddirection": 144,
+      "temperature": 20.3,
+      "windspeed": 3.4,
+      "winddirection": 148,
       "is_day": 0,
       "weathercode": 81
     },
@@ -4460,13 +4460,13 @@
     "meta": {
       "city": "Mwanza",
       "city_key": "mwanza",
-      "fetched_at": "2026-12-09T02:20:03.346313+00:00"
+      "fetched_at": "2026-12-09T02:35:04.793926+00:00"
     }
   },
   "zanzibar": {
     "latitude": -6.151142,
     "longitude": 39.24812,
-    "generationtime_ms": 0.5506277084350586,
+    "generationtime_ms": 0.5716085433959961,
     "utc_offset_seconds": 10800,
     "timezone": "Africa/Dar_es_Salaam",
     "timezone_abbreviation": "GMT+3",
@@ -4481,11 +4481,11 @@
       "weathercode": "wmo code"
     },
     "current_weather": {
-      "time": "2026-12-09T05:15",
+      "time": "2026-12-09T05:30",
       "interval": 900,
-      "temperature": 25.8,
+      "temperature": 25.7,
       "windspeed": 6.7,
-      "winddirection": 275,
+      "winddirection": 265,
       "is_day": 0,
       "weathercode": 51
     },
@@ -5576,7 +5576,7 @@
     "meta": {
       "city": "Zanzibar",
       "city_key": "zanzibar",
-      "fetched_at": "2026-12-09T02:20:03.546012+00:00"
+      "fetched_at": "2026-12-09T02:35:05.101698+00:00"
     }
   }
 }
