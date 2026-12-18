@@ -1,12 +1,22 @@
 [
   {
-    "timestamp": "2026-12-18T12:05:12.579377+00:00",
+    "timestamp": "2026-12-18T12:20:13.290501+00:00",
     "city": "Dar es Salaam",
     "city_key": "dar_es_salaam",
     "field": "windspeed",
-    "value": 13.3,
+    "value": 13.4,
     "type": "statistical_anomaly",
-    "detail": "windspeed=13.3 z=3.14 (\u03bc=4.7 \u03c3=2.7)",
+    "detail": "windspeed=13.4 z=3.04 (\u03bc=4.8 \u03c3=2.8)",
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-18T12:20:13.290501+00:00",
+    "city": "Zanzibar",
+    "city_key": "zanzibar",
+    "field": "windspeed",
+    "value": 12.5,
+    "type": "statistical_anomaly",
+    "detail": "windspeed=12.5 z=2.52 (\u03bc=4.7 \u03c3=3.1)",
     "severity": "medium"
   }
 ]
