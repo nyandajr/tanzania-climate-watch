@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "timestamp": "2026-12-18T15:05:12.862707+00:00",
+    "city": "Dodoma",
+    "city_key": "dodoma",
+    "field": "windspeed",
+    "value": 10.2,
+    "type": "statistical_anomaly",
+    "detail": "windspeed=10.2 z=2.56 (\u03bc=3.4 \u03c3=2.7)",
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-18T15:05:12.862707+00:00",
+    "city": "Arusha",
+    "city_key": "arusha",
+    "field": "humidity",
+    "value": 65.0,
+    "type": "statistical_anomaly",
+    "detail": "humidity=65.0 z=2.66 (\u03bc=83.3 \u03c3=6.9)",
+    "severity": "medium"
+  }
+]
