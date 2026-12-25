@@ -2,21 +2,67 @@
   {
     "city_key": "dar_es_salaam",
     "city": "Dar es Salaam",
-    "predicted_at": "2026-12-25T12:35:40.664838+00:00",
+    "predicted_at": "2026-12-25T12:50:09.194390+00:00",
     "model_type": "ridge_regression",
-    "mae": 0.1259474520853906,
-    "data_points": 15243,
-    "next_hour_prediction": 28.566390067887554,
-    "forecast_7day": {}
+    "mae": 0.1260261445333198,
+    "data_points": 15244,
+    "next_hour_prediction": 28.192888871215985,
+    "forecast_7day": {
+      "dates": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "temp_max": [
+        30.4,
+        27.7,
+        29.1,
+        28.8,
+        29.6,
+        30.3,
+        28.9
+      ],
+      "temp_min": [
+        24.6,
+        23.7,
+        23.3,
+        23.8,
+        24.3,
+        24.3,
+        24.0
+      ],
+      "precipitation": [
+        8.0,
+        18.7,
+        11.9,
+        9.4,
+        1.9,
+        1.5,
+        13.2
+      ],
+      "windspeed_max": [
+        17.1,
+        10.9,
+        11.4,
+        11.6,
+        11.1,
+        12.8,
+        8.3
+      ]
+    }
   },
   {
     "city_key": "dodoma",
     "city": "Dodoma",
-    "predicted_at": "2026-12-25T12:35:41.203236+00:00",
+    "predicted_at": "2026-12-25T12:50:09.787441+00:00",
     "model_type": "ridge_regression",
-    "mae": 0.1631467538303001,
-    "data_points": 15364,
-    "next_hour_prediction": 27.857205190325306,
+    "mae": 0.16360320533031747,
+    "data_points": 15365,
+    "next_hour_prediction": 26.466398714602853,
     "forecast_7day": {
       "dates": [
         "2026-12-25",
@@ -68,11 +114,11 @@
   {
     "city_key": "arusha",
     "city": "Arusha",
-    "predicted_at": "2026-12-25T12:35:41.700347+00:00",
+    "predicted_at": "2026-12-25T12:50:10.283717+00:00",
     "model_type": "ridge_regression",
-    "mae": 0.18720161589226078,
-    "data_points": 15378,
-    "next_hour_prediction": 25.606253305761438,
+    "mae": 0.18724735762311098,
+    "data_points": 15379,
+    "next_hour_prediction": 25.31402221494678,
     "forecast_7day": {
       "dates": [
         "2026-12-25",
@@ -124,11 +170,11 @@
   {
     "city_key": "mwanza",
     "city": "Mwanza",
-    "predicted_at": "2026-12-25T12:35:42.202724+00:00",
+    "predicted_at": "2026-12-25T12:50:10.798276+00:00",
     "model_type": "ridge_regression",
-    "mae": 0.18366900421154508,
-    "data_points": 15412,
-    "next_hour_prediction": 26.732039976583977,
+    "mae": 0.18367582983879946,
+    "data_points": 15413,
+    "next_hour_prediction": 26.536272948203774,
     "forecast_7day": {
       "dates": [
         "2026-12-25",
@@ -180,11 +226,11 @@
   {
     "city_key": "zanzibar",
     "city": "Zanzibar",
-    "predicted_at": "2026-12-25T12:35:42.692207+00:00",
+    "predicted_at": "2026-12-25T12:50:11.284124+00:00",
     "model_type": "ridge_regression",
-    "mae": 0.13179641172243992,
-    "data_points": 15423,
-    "next_hour_prediction": 30.505272217418522,
+    "mae": 0.13182140186905925,
+    "data_points": 15424,
+    "next_hour_prediction": 30.208584512977932,
     "forecast_7day": {
       "dates": [
         "2026-12-25",
