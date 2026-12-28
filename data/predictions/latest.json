@@ -2,11 +2,11 @@
   {
     "city_key": "dar_es_salaam",
     "city": "Dar es Salaam",
-    "predicted_at": "2026-12-28T05:35:40.116298+00:00",
+    "predicted_at": "2026-12-28T05:50:09.176229+00:00",
     "model_type": "ridge_regression",
-    "mae": 0.1266387620021762,
-    "data_points": 15501,
-    "next_hour_prediction": 26.53792723181256,
+    "mae": 0.12665018864073965,
+    "data_points": 15502,
+    "next_hour_prediction": 26.92819460149379,
     "forecast_7day": {
       "dates": [
         "2026-12-28",
@@ -58,11 +58,11 @@
   {
     "city_key": "dodoma",
     "city": "Dodoma",
-    "predicted_at": "2026-12-28T05:35:40.665160+00:00",
+    "predicted_at": "2026-12-28T05:50:09.697579+00:00",
     "model_type": "ridge_regression",
-    "mae": 0.1683556883599009,
-    "data_points": 15622,
-    "next_hour_prediction": 21.6944527493669,
+    "mae": 0.16831338264853765,
+    "data_points": 15623,
+    "next_hour_prediction": 21.998618819227612,
     "forecast_7day": {
       "dates": [
         "2026-12-28",
@@ -114,11 +114,11 @@
   {
     "city_key": "arusha",
     "city": "Arusha",
-    "predicted_at": "2026-12-28T05:35:41.271604+00:00",
+    "predicted_at": "2026-12-28T05:50:10.303480+00:00",
     "model_type": "ridge_regression",
-    "mae": 0.19003105920541757,
-    "data_points": 15634,
-    "next_hour_prediction": 19.30488136566667,
+    "mae": 0.19001610516250664,
+    "data_points": 15635,
+    "next_hour_prediction": 19.5046673531158,
     "forecast_7day": {
       "dates": [
         "2026-12-28",
@@ -170,21 +170,67 @@
   {
     "city_key": "mwanza",
     "city": "Mwanza",
-    "predicted_at": "2026-12-28T05:35:41.784391+00:00",
+    "predicted_at": "2026-12-28T05:50:10.867077+00:00",
     "model_type": "ridge_regression",
-    "mae": 0.17736294376228498,
-    "data_points": 15669,
-    "next_hour_prediction": 20.80347251418996,
-    "forecast_7day": {}
+    "mae": 0.1774914687157331,
+    "data_points": 15670,
+    "next_hour_prediction": 21.496515098659177,
+    "forecast_7day": {
+      "dates": [
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "temp_max": [
+        24.4,
+        26.3,
+        27.5,
+        27.1,
+        26.5,
+        27.4,
+        24.6
+      ],
+      "temp_min": [
+        18.3,
+        18.8,
+        19.6,
+        20.1,
+        19.5,
+        19.4,
+        19.0
+      ],
+      "precipitation": [
+        15.9,
+        5.1,
+        0.1,
+        0.8,
+        4.8,
+        4.9,
+        14.0
+      ],
+      "windspeed_max": [
+        16.0,
+        14.0,
+        15.6,
+        12.2,
+        8.8,
+        12.8,
+        13.4
+      ]
+    }
   },
   {
     "city_key": "zanzibar",
     "city": "Zanzibar",
-    "predicted_at": "2026-12-28T05:35:42.289046+00:00",
+    "predicted_at": "2026-12-28T05:50:11.383185+00:00",
     "model_type": "ridge_regression",
-    "mae": 0.1343800572198908,
-    "data_points": 15682,
-    "next_hour_prediction": 26.689656015843152,
+    "mae": 0.13407482137929974,
+    "data_points": 15683,
+    "next_hour_prediction": 26.88871968674189,
     "forecast_7day": {
       "dates": [
         "2026-12-28",
