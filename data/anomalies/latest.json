@@ -1,22 +1,22 @@
 [
   {
-    "timestamp": "2026-12-29T13:05:12.983474+00:00",
-    "city": "Dar es Salaam",
-    "city_key": "dar_es_salaam",
-    "field": "humidity",
-    "value": 65.0,
-    "type": "statistical_anomaly",
-    "detail": "humidity=65.0 z=2.66 (\u03bc=89.5 \u03c3=9.2)",
-    "severity": "medium"
-  },
-  {
-    "timestamp": "2026-12-29T13:05:12.983474+00:00",
+    "timestamp": "2026-12-29T13:20:13.798400+00:00",
     "city": "Mwanza",
     "city_key": "mwanza",
     "field": "humidity",
-    "value": 53.0,
+    "value": 55.0,
     "type": "statistical_anomaly",
-    "detail": "humidity=53.0 z=2.86 (\u03bc=78.9 \u03c3=9.1)",
+    "detail": "humidity=55.0 z=2.53 (\u03bc=78.7 \u03c3=9.4)",
+    "severity": "medium"
+  },
+  {
+    "timestamp": "2026-12-29T13:20:13.798400+00:00",
+    "city": "Zanzibar",
+    "city_key": "zanzibar",
+    "field": "windspeed",
+    "value": 16.7,
+    "type": "statistical_anomaly",
+    "detail": "windspeed=16.7 z=2.59 (\u03bc=8.3 \u03c3=3.2)",
     "severity": "medium"
   }
 ]
